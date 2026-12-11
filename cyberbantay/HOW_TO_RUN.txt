@@ -1,0 +1,14 @@
+CYBERBANTAY: SURVIVE THE NIGHT - source code (17 .java files, package cyberbantay)
+
+Run in an IDE (IntelliJ IDEA, VS Code, Eclipse, NetBeans):
+  Open this folder as a project, then run cyberbantay/Main.java.
+
+Run from a terminal (Java 17 or newer), inside this folder:
+  javac -d out *.java
+  java -cp out cyberbantay.Main
+
+To play in the terminal instead of the game window:
+  java -cp out cyberbantay.Main --console
+
+The halimaw pictures are in cyberbantay/halimaw/. Run the game from this
+folder so it can find them (if they are missing, simple drawings are shown).
